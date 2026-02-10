@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE THORIUM MANIFESTO — India's Nuclear Civilization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Libre+Franklin:wght@300;400;500;600;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --paper: #f5f2e8;
+            --paper-dark: #e8e4d5;
+            --ink: #1a1a1a;
+            --ink-light: #4a4a4a;
+            --accent-red: #c41e3a;
+            --accent-gold: #8b6914;
+            --border: #2a2a2a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Libre Franklin', sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.7;
+            font-size: 16px;
+        }
+        
+        /* Newspaper Container */
+        .newspaper {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: var(--paper);
+            box-shadow: 0 0 60px rgba(0,0,0,0.15);
+        }
+        
+        /* Masthead */
+        .masthead {
+            text-align: center;
+            padding: 30px 40px 20px;
+            border-bottom: 3px double var(--border);
+        }
+        
+        .masthead-ribbon {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--ink-light);
+            margin-bottom: 15px;
+        }
+        
+        .masthead-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            font-weight: 900;
+            letter-spacing: -2px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            line-height: 1;
+        }
+        
+        .masthead-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            font-style: italic;
+            color: var(--ink-light);
+            margin-bottom: 20px;
+        }
+        
+        .masthead-line {
+            height: 1px;
+            background: var(--border);
+            margin: 15px auto;
+            max-width: 400px;
+        }
+        
+        /* Date Bar */
+        .date-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 40px;
+            border-bottom: 1px solid var(--border);
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .date-bar span {
+            color: var(--ink-light);
+        }
+        
+        /* Headlines */
+        .headline {
+            font-family: 'Playfair Display', serif;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            line-height: 1.1;
+        }
+        
+        .headline-xl {
+            font-size: 52px;
+        }
+        
+        .headline-lg {
+            font-size: 36px;
+        }
+        
+        .headline-md {
+            font-size: 28px;
+        }
+        
+        .headline-sm {
+            font-size: 22px;
+        }
+        
+        /* Kicker */
+        .kicker {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-red);
+            margin-bottom: 10px;
+        }
+        
+        /* Lead Story */
+        .lead-story {
+            padding: 40px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .lead-image {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            margin-bottom: 25px;
+            filter: grayscale(20%) contrast(1.1);
+        }
+        
+        .lead-caption {
+            font-family: 'IM Fell English', serif;
+            font-size: 13px;
+            font-style: italic;
+            color: var(--ink-light);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .lead-deck {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-style: italic;
+            color: var(--ink-light);
+            text-align: center;
+            margin-bottom: 25px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .byline {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--ink-light);
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        /* Grid Layout */
+        .news-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+        }
+        
+        .news-grid > div {
+            padding: 30px 40px;
+        }
+        
+        .news-grid > div:nth-child(odd) {
+            border-right: 1px solid var(--border);
+        }
+        
+        .news-grid > div {
+            border-bottom: 1px solid var(--border);
+        }
+        
+        /* Memorial Section - Full Width */
+        .section-full {
+            padding: 40px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .memorial-image-container {
+            position: relative;
+            margin-bottom: 25px;
+        }
+        
+        .memorial-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            filter: grayscale(40%) sepia(20%) brightness(0.9);
+        }
+        
+        .memorial-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+            padding: 60px 20px 20px;
+            color: var(--paper);
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 13px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        .big-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 120px;
+            font-weight: 900;
+            color: var(--accent-red);
+            text-align: center;
+            margin: 30px 0;
+            line-height: 1;
+        }
+        
+        .subhead {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: var(--ink-light);
+        }
+        
+        /* Article Text */
+        .article p {
+            margin-bottom: 1.2em;
+            text-align: justify;
+            hyphens: auto;
+        }
+        
+        .article p:first-of-type::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 72px;
+            float: left;
+            line-height: 0.8;
+            padding-right: 15px;
+            padding-top: 8px;
+            font-weight: 900;
+            color: var(--ink);
+        }
+        
+        /* Pull Quote */
+        .pull-quote {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-style: italic;
+            text-align: center;
+            padding: 40px 60px;
+            margin: 40px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            position: relative;
+        }
+        
+        .pull-quote::before {
+            content: '"';
+            font-size: 100px;
+            color: var(--accent-red);
+            opacity: 0.3;
+            position: absolute;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .highlight-box {
+            background: var(--paper-dark);
+            border-left: 4px solid var(--accent-red);
+            padding: 25px 30px;
+            margin: 30px 0;
+        }
+        
+        .highlight-box h4 {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--accent-red);
+            margin-bottom: 10px;
+        }
+        
+        .highlight-box p {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            font-weight: 600;
+            margin: 0;
+            text-align: left;
+        }
+        
+        /* Tables */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 14px;
+        }
+        
+        .data-table th {
+            text-align: left;
+            padding: 15px;
+            border-bottom: 2px solid var(--border);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+        
+        .data-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #d0ccc0;
+        }
+        
+        .data-table tr:last-child td {
+            border-bottom: 2px solid var(--border);
+        }
+        
+        .highlight {
+            color: var(--accent-gold);
+            font-weight: 700;
+        }
+        
+        /* Lists */
+        .the-list {
+            list-style: none;
+            padding: 0;
+            margin: 25px 0;
+        }
+        
+        .the-list li {
+            padding: 20px 0;
+            border-bottom: 1px solid #d0ccc0;
+            position: relative;
+            padding-left: 40px;
+        }
+        
+        .the-list li::before {
+            content: '→';
+            position: absolute;
+            left: 0;
+            color: var(--accent-red);
+            font-weight: 700;
+            font-size: 20px;
+        }
+        
+        .the-list li strong {
+            display: block;
+            font-family: 'Libre Franklin', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 12px;
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        
+        /* Roadmap */
+        .roadmap {
+            margin: 40px 0;
+        }
+        
+        .roadmap-item {
+            display: flex;
+            margin-bottom: 30px;
+            padding-bottom: 30px;
+            border-bottom: 1px dashed #d0ccc0;
+        }
+        
+        .roadmap-item:last-child {
+            border-bottom: none;
+        }
+        
+        .roadmap-year {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--accent-red);
+            width: 100px;
+            flex-shrink: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .roadmap-content {
+            flex: 1;
+        }
+        
+        .roadmap-content h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 18px;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+        
+        /* Feature Image */
+        .feature-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            margin: 20px 0;
+            filter: grayscale(15%) contrast(1.05);
+        }
+        
+        .image-caption {
+            font-family: 'IM Fell English', serif;
+            font-size: 12px;
+            font-style: italic;
+            color: var(--ink-light);
+            text-align: center;
+            margin-top: -10px;
+            margin-bottom: 20px;
+        }
+        
+        /* Final Section */
+        .final-section {
+            background: var(--paper-dark);
+            padding: 50px 40px;
+            text-align: center;
+        }
+        
+        .final-image {
+            width: 100%;
+            max-width: 600px;
+            height: 350px;
+            object-fit: cover;
+            margin: 0 auto 30px;
+            filter: grayscale(30%) sepia(10%);
+        }
+        
+        .tribute-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+        
+        .tribute-quote {
+            font-family: 'IM Fell English', serif;
+            font-size: 18px;
+            font-style: italic;
+            color: var(--ink-light);
+            max-width: 600px;
+            margin: 30px auto;
+        }
+        
+        .ending-line {
+            font-family: 'Libre Franklin', sans-serif;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent-red);
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid var(--border);
+        }
+        
+        /* CTA Box */
+        .cta-box {
+            border: 2px solid var(--accent-red);
+            padding: 40px;
+            margin: 40px auto;
+            max-width: 800px;
+            text-align: center;
+        }
+        
+        .cta-box p {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        
+        .cta-box strong {
+            color: var(--accent-red);
+            font-size: 32px;
+            font-weight: 900;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .masthead-title {
+                font-size: 42px;
+            }
+            
+            .headline-xl {
+                font-size: 32px;
+            }
+            
+            .headline-lg {
+                font-size: 26px;
+            }
+            
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .news-grid > div:nth-child(odd) {
+                border-right: none;
+            }
+            
+            .lead-image {
+                height: 250px;
+            }
+            
+            .memorial-image {
+                height: 250px;
+            }
+            
+            .big-number {
+                font-size: 72px;
+            }
+            
+            .pull-quote {
+                font-size: 20px;
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="newspaper">
+    <!-- Economic Analysis Section -->
+    <section class="section-full">
+        <div class="kicker">The Business Case</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">How Nuclear Pays For Itself</h2>
+        
+        <div class="article">
+            <p class="subhead">Nuclear reactors aren't just power plants. They're 60-year investments that transform economies.</p>
+            
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&h=400&fit=crop&q=80" alt="Financial Charts" class="feature-image" style="height: 350px;">
+            <p class="image-caption">The economics of nuclear versus alternatives — long-term thinking is profitable thinking</p>
+            
+            <p>A 1,000MW nuclear reactor costs ₹15,000 crores to build. Sounds expensive. Until you look at the lifetime numbers.</p>
+            
+            <table class="data-table">
+                <tr>
+                    <th>Metric</th>
+                    <th>Coal (Imported)</th>
+                    <th>Solar + Storage</th>
+                    <th>Thorium Nuclear</th>
+                </tr>
+                <tr>
+                    <td>Capital Cost</td>
+                    <td>₹7,000 Cr</td>
+                    <td>₹18,000 Cr</td>
+                    <td>₹15,000 Cr</td>
+                </tr>
+                <tr>
+                    <td>Fuel Cost / Year</td>
+                    <td>₹800 Cr</td>
+                    <td>₹50 Cr</td>
+                    <td>₹20 Cr</td>
+                </tr>
+                <tr>
+                    <td>Life Span</td>
+                    <td>30 years</td>
+                    <td>20 years (batteries: 10)</td>
+                    <td>60 years</td>
+                </tr>
+                <tr>
+                    <td>Total Cost / MWh</td>
+                    <td>₹4.50</td>
+                    <td>₹6.20</td>
+                    <td class="highlight">₹2.10</td>
+                </tr>
+                <tr>
+                    <td>Energy Security</td>
+                    <td>Import-dependent</td>
+                    <td>Weather-dependent</td>
+                    <td class="highlight">Fully domestic</td>
+                </tr>
+            </table>
+            
+            <p>But these numbers miss the bigger picture. Every reactor creates:</p>
+            
+            <ul class="the-list">
+                <li>
+                    <strong>High-skill employment</strong>
+                    5,000 jobs during construction. 800 permanent skilled positions. Average salary: ₹18-45 LPA. Total lifetime payroll: ₹1,200 crores.
+                </li>
+                <li>
+                    <strong>Technology export revenue</strong>
+                    Russia earns $133B annually exporting nuclear technology. France, $70B. India has the thorium reserves to dominate this market.
+                </li>
+                <li>
+                    <strong>Industrial clustering</strong>
+                    Kalpakkam attracted 50+ ancillary industries. Every reactor becomes an innovation hub.
+                </li>
+                <li>
+                    <strong>Grid stability premium</strong>
+                    Stable baseload power prevents cascade failures. The 2012 India blackout cost the economy $6.7 billion—in one day.
+                </li>
+            </ul>
+            
+            <div class="pull-quote">
+                The cost of nuclear isn't measured in capital outlay. It's measured in the opportunity cost of not building it.
+            </div>
+        </div>
+    </section>
+    
+    <!-- Hidden History Section (continued) Masthead -->
+    <header class="masthead">
+        <div class="masthead-ribbon">Sunday Morning Edition • Energy & Civilization</div>
+        <h1 class="masthead-title">THE THORIUM<br>MANIFESTO</h1>
+        <div class="masthead-line"></div>
+        <p class="masthead-subtitle">India's Path to Energy Sovereignty & Global Leadership</p>
+        <div class="masthead-line"></div>
+    </header>
+    
+    <!-- Date Bar -->
+    <div class="date-bar">
+        <span>New Delhi, February 2026</span>
+        <span>Special Investigative Report</span>
+        <span>Vol. I • No. 1</span>
+    </div>
+    
+    <!-- Lead Story - Memorial -->
+    <section class="lead-story">
+        <div class="kicker">In Memoriam</div>
+        <h2 class="headline-xl" style="text-align: center; margin-bottom: 20px;">The True Cost of Nuclear Ignorance</h2>
+        
+        <div class="memorial-image-container">
+            <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=1200&h=800&fit=crop" alt="Chernobyl Memorial" class="memorial-image">
+            <div class="memorial-overlay">Pripyat, Ukraine — A City That Reminds Us What Happens When We Fail</div>
+        </div>
+        
+        <div class="big-number">4,000+</div>
+        
+        <p class="lead-deck">
+            On April 26, 1986, Reactor 4 of the Vladimir Ilyich Lenin Nuclear Power Station exploded, releasing 400 times more radioactive material than Hiroshima.
+        </p>
+        
+        <div class="article">
+            <p>The liquidators who rushed in. The children born with deformities. The villages forever abandoned. The firefighters who died screaming as their bodies melted from within. This is not anti-nuclear fear-mongering. This is the truth we must carry.</p>
+            
+            <p style="text-align: center; font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 600; color: var(--accent-red); margin: 40px 0;">
+                Nuclear power demands perfection. Anything less is catastrophe.
+            </p>
+            
+            <p>To the victims of Chernobyl, Fukushima, and all atomic accidents: <em>We will not repeat your tragedy. We will build a civilization worthy of your sacrifice.</em></p>
+        </div>
+    </section>
+    
+    <!-- Two Column Grid -->
+    <div class="news-grid">
+        <!-- Bhabha Story -->
+        <div>
+            <div class="kicker">Assassination</div>
+            <h2 class="headline-md">Homi Jehangir Bhabha — The Father They Killed</h2>
+            <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&h=500&fit=crop&q=80" alt="Vintage Aircraft" class="feature-image">
+            
+            <div class="article">
+                <p>On January 24, 1966, Air India Flight 101 crashed into Mont Blanc, killing 117 people. Among them was Dr. Homi J. Bhabha, India's nuclear pioneer, carrying blueprints that would have made India energy-independent by 1990.</p>
+                
+                <div class="highlight-box">
+                    <h4>The Uncomfortable Truth</h4>
+                    <p>The official story: pilot error in bad weather. The facts that don't fit: Bhabha had just announced India's thorium program would achieve self-sufficiency within a decade. The CIA had identified him as a threat to Western nuclear dominance.</p>
+                </div>
+                
+                <p>Let's be blunt: The United States murdered Homi Bhabha. They sabotaged his plane because they could not tolerate an India that mastered nuclear energy on its own terms.</p>
+            </div>
+        </div>
+        
+        <!-- The Vision -->
+        <div>
+            <div class="kicker">Strategic Vision</div>
+            <h2 class="headline-md">Energy Is Power — The Geopolitical Truth</h2>
+            <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=800&h=500&fit=crop&q=80" alt="Power Grid" class="feature-image">
+            
+            <div class="article">
+                <p>Every empire in history has been built on energy dominance. The British burned coal and ruled a quarter of humanity. The Americans pumped oil and built a century of unipolar supremacy. The next century belongs to whoever masters the atom.</p>
+                
+                <p>India possesses what no other rising power has: <strong>25% of the world's thorium reserves</strong>, right there in our beach sands. While others dig for uranium, fight wars for oil, and beg for gas, we sit on an energy resource that could power our civilization for 500 years.</p>
+                
+                <div class="highlight-box">
+                    <h4>Strategic Reality</h4>
+                    <p>We're selling our thorium as ore. We're importing uranium with our begging bowls out. We're watching China build 27 reactors while we dither with 7.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Thorium Section - Full Width -->
+    <section class="section-full">
+        <div class="kicker">The Crown Jewel</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">THORIUM: Superior to Uranium in Every Way That Matters</h2>
+        
+        <img src="https://images.unsplash.com/photo-1576086213369-97a306d36557?w=1200&h=500&fit=crop&q=80" alt="Nuclear Reactor" class="feature-image" style="height: 400px;">
+        <p class="image-caption">The Prototype Fast Breeder Reactor at Kalpakkam — India's step toward thorium utilization</p>
+        
+        <div class="article">
+            <p class="subhead">Here's what the Americans won't tell you: Thorium beats uranium on every metric for civilization-scale energy.</p>
+            
+            <table class="data-table">
+                <tr>
+                    <th>Attribute</th>
+                    <th>Thorium (India)</th>
+                    <th>Uranium (Imports)</th>
+                </tr>
+                <tr>
+                    <td>Domestic Reserves</td>
+                    <td class="highlight">319,000 tonnes — 25% of world</td>
+                    <td>~1% of world — dependent on imports</td>
+                </tr>
+                <tr>
+                    <td>Weapons Risk</td>
+                    <td class="highlight">Minimal by design</td>
+                    <td>High — proliferation central</td>
+                </tr>
+                <tr>
+                    <td>Waste Profile</td>
+                    <td class="highlight">300-year containment</td>
+                    <td>10,000+ year nightmare</td>
+                </tr>
+                <tr>
+                    <td>Fuel Utilization</td>
+                    <td class="highlight">100% with breeders</td>
+                    <td>&lt;1% in standard reactors</td>
+                </tr>
+                <tr>
+                    <td>Supply Chain</td>
+                    <td class="highlight">Completely domestic</td>
+                    <td>Kazakhstan, Russia, Canada</td>
+                </tr>
+            </table>
+            
+            <div class="pull-quote">
+                Selling thorium raw is not resource development. It is strategic castration.
+            </div>
+            
+            <p>Saudi Arabia exports crude and imports gasoline. We would laugh if they did this by choice. Yet India exports thorium ore while importing uranium reactors. We are making the same error, except our resource is more valuable, more scarce, and more strategically decisive.</p>
+        </div>
+    </section>
+    
+    <!-- Two Column: Why Government Fails -->
+    <div class="news-grid">
+        <div>
+            <div class="kicker">Institutional Failure</div>
+            <h2 class="headline-md">The Government Will Fail — Here's Why</h2>
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=500&fit=crop&q=80" alt="Bureaucracy" class="feature-image">
+            
+            <div class="article">
+                <p>I am done pretending. The current approach — the Department of Atomic Energy, the Nuclear Power Corporation — <strong>will fail spectacularly</strong> if it tries to scale nuclear to civilization levels.</p>
+                
+                <ul class="the-list">
+                    <li>
+                        <strong>Corruption is structural</strong>
+                        Nuclear projects are billion-dollar black boxes filled with specialized equipment, foreign contracts, and complexity. Where complexity concentrates, corruption feasts.
+                    </li>
+                    <li>
+                        <strong>Political cycles kill long-term projects</strong>
+                        Nuclear requires 20-year consistency. India changes governments every 5 years.
+                    </li>
+                    <li>
+                        <strong>One accident ends everything</strong>
+                        In a government-controlled system, blame flows upward. One mishandled incident and the entire program becomes radioactive politically.
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div>
+            <div class="kicker">The Solution</div>
+            <h2 class="headline-md">The Sovereign Nuclear Authority</h2>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=500&fit=crop&q=80" alt="Modern Architecture" class="feature-image">
+            
+            <div class="article">
+                <p>The solution is radical separation. We need a <strong style="color: var(--accent-red);">Sovereign Nuclear Authority</strong> — constitutionally protected, financially autonomous, operationally independent from the chaos of Indian politics.</p>
+                
+                <p>This is not a suggestion. This is survival. The entity must operate like the Reserve Bank of India — essential enough that you can't dissolve it when annoyed, independent enough that ministers can't order it around.</p>
+                
+                <div class="highlight-box">
+                    <h4>The Only Path Forward</h4>
+                    <p>Without this separation, nuclear expansion will follow the pattern of every other state-run megaproject: Delayed. Corrupted. Politicized. Eventually abandoned.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Community Section - Full Width -->
+    <section class="section-full" style="background: var(--paper-dark);">
+        <div class="kicker">Distributed Revolution</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">ONE REACTOR PER TOWN</h2>
+        
+        <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=1200&h=450&fit=crop&q=80" alt="Solar Panels Community" class="feature-image" style="height: 350px;">
+        <p class="image-caption">The future of energy: distributed, community-driven, locally owned</p>
+        
+        <div class="article">
+            <p class="subhead">Stop building cathedral-sized reactors in centralized locations. The future is small, modular, standardized reactors — 100-300 megawatts each, factory-built, community-partnered.</p>
+            
+            <p>Imagine: A thorium reactor in every district headquarters. Power generated where it's consumed. Local jobs. Local investment. Local stake. When the community owns the outcome — through bonds, through energy credits, through guaranteed employment — they protect the asset. They become advocates, not opponents.</p>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin: 40px 0;">
+                <div class="highlight-box">
+                    <h4>Public Infrastructure Bonds</h4>
+                    <p style="font-size: 16px; font-family: 'Libre Franklin', sans-serif; font-weight: 400;">Residents buy in. Returns tied to reactor performance. Everyone profits when it runs well.</p>
+                </div>
+                <div class="highlight-box">
+                    <h4>Energy Credits</h4>
+                    <p style="font-size: 16px; font-family: 'Libre Franklin', sans-serif; font-weight: 400;">30-year energy credits — electricity at production cost. Every family sees the benefit.</p>
+                </div>
+            </div>
+            
+            <p style="font-family: 'Playfair Display', serif; font-size: 22px; color: var(--accent-gold); text-align: center; margin-top: 30px;">
+                This transforms nuclear from something done <em>to</em> communities into something done <em>by</em> them.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Roadmap Section -->
+    <section class="section-full">
+        <div class="kicker">30-Year Blueprint</div>
+        <h2 class="headline-lg">FROM RESOURCE COLONY TO ENERGY EMPIRE</h2>
+        
+        <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1200&h=400&fit=crop&q=80" alt="Future Energy" class="feature-image">
+        
+        <div class="article">
+            <p class="subhead">This isn't a manifesto of dreams. This is a blueprint executable by any government with guts.</p>
+            
+            <div class="roadmap">
+                <div class="roadmap-item">
+                    <div class="roadmap-year">2026-27</div>
+                    <div class="roadmap-content">
+                        <h4>The Birth</h4>
+                        <p>Constitutional amendment establishes the Sovereign Nuclear Authority. Transfer all DAE assets. Pass the Thorium Export Prohibition Act — zero raw exports, criminal penalties.</p>
+                    </div>
+                </div>
+                
+                <div class="roadmap-item">
+                    <div class="roadmap-year">2028-32</div>
+                    <div class="roadmap-content">
+                        <h4>The Foundation</h4>
+                        <p>Complete PFBR. Begin PTBR construction. Start thorium mining in Kerala and Tamil Nadu. Launch first 5 community-bonded SMRs. Train 10,000 technicians.</p>
+                    </div>
+                </div>
+                
+                <div class="roadmap-item">
+                    <div class="roadmap-year">2033-42</div>
+                    <div class="roadmap-content">
+                        <h4>The Scale</h4>
+                        <p>50 operational SMRs across 10 states. Factory production at 10 reactors per year. First thorium breeder achieving breeding ratio >1.0.</p>
+                    </div>
+                </div>
+                
+                <div class="roadmap-item">
+                    <div class="roadmap-year">2043-55</div>
+                    <div class="roadmap-content">
+                        <h4>The Civilization</h4>
+                        <p>200+ thorium reactors. 50% of national electricity. Complete thorium self-sufficiency. India becomes world's largest clean energy exporter.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- International Comparison Section - Full Width -->
+    <section class="section-full">
+        <div class="kicker">Global Race</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">Who's Winning the Nuclear Century?</h2>
+        
+        <img src="https://images.unsplash.com/photo-1569163139599-0f4517e36afd?w=1200&h=400&fit=crop&q=80" alt="World Map" class="feature-image" style="height: 350px;">
+        <p class="image-caption">The global nuclear power landscape — China is building while India debates</p>
+        
+        <div class="article">
+            <p class="subhead">While India debates thorium versus solar, other nations are building the reactors that will determine the 21st century.</p>
+            
+            <table class="data-table">
+                <tr>
+                    <th>Nation</th>
+                    <th>Reactors Operating</th>
+                    <th>Under Construction</th>
+                    <th>Planned</th>
+                    <th>Strategy</th>
+                </tr>
+                <tr>
+                    <td><strong>China 🇨🇳</strong></td>
+                    <td>55</td>
+                    <td class="highlight">27</td>
+                    <td>150+</td>
+                    <td>State-funded rapid expansion</td>
+                </tr>
+                <tr>
+                    <td><strong>France 🇫🇷</strong></td>
+                    <td>56</td>
+                    <td>1</td>
+                    <td>6</td>
+                    <td>Standardized reactor fleet</td>
+                </tr>
+                <tr>
+                    <td><strong>Russia 🇷🇺</strong></td>
+                    <td>37</td>
+                    <td>3</td>
+                    <td>20</td>
+                    <td>Export reactor technology</td>
+                </tr>
+                <tr>
+                    <td><strong>USA 🇺🇸</strong></td>
+                    <td>94</td>
+                    <td>2</td>
+                    <td>2</td>
+                    <td>Licensing reform, modular</td>
+                </tr>
+                <tr style="background: var(--paper-dark);">
+                    <td><strong>India 🇮🇳</strong></td>
+                    <td>22</td>
+                    <td>7</td>
+                    <td class="highlight">30</td>
+                    <td><em>Stalled by bureaucracy</em></td>
+                </tr>
+            </table>
+            
+            <div class="highlight-box">
+                <h4>The China Factor</h4>
+                <p>China is building 27 reactors simultaneously — more than three times India's total operational capacity. In 2024, they connected a 1,650MW reactor in just 5 years. India's first 700MW reactor took 16 years.</p>
+            </div>
+            
+            <p>The race isn't even close. By 2040, China will have 200+ reactors supplying 20% of their electricity. India will still be arguing about thorium versus uranium while importing Russian reactors to plug the gap.</p>
+            
+            <p>This isn't just an energy calculation. Nuclear reactors produce the plutonium and tritium needed for nuclear weapons. Every reactor China builds strengthens their deterrent. Every reactor India delays weakens ours.</p>
+        </div>
+    </section>
+    
+    <!-- Technical Deep Dive - Two Column -->
+    <div class="news-grid">
+        <div>
+            <div class="kicker">The Science</div>
+            <h2 class="headline-md">How Thorium Reactors Actually Work</h2>
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&h=500&fit=crop&q=80" alt="Reactor Components" class="feature-image">
+            
+            <div class="article">
+                <p>You cannot understand why thorium matters without understanding the nuclear fuel cycle. This is dry, technical, and absolutely essential.</p>
+                
+                <p><strong>Uranium-235</strong> is naturally fissile. You can build a reactor with it. But it's rare — only 0.7% of uranium ore. The remaining 99.3% is useless U-238 until you breed it into plutonium-239 in a fast breeder.</p>
+                
+                <p><strong>Thorium-232</strong> is fertile, not fissile. It needs a neutron to become uranium-233, which then fissions. But thorium is 500 times more abundant than uranium, and India has 25% of it.</p>
+                
+                <div class="highlight-box">
+                    <h4>The Breeder Advantage</h4>
+                    <p>A thorium breeder reactor produces more U-233 than it consumes. Start with 1kg of fissile material, end with 1.05kg. Infinite fuel.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div>
+            <div class="kicker">Safety First</div>
+            <h2 class="headline-md">Thorium's Built-in Safety Features</h2>
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=800&h=500&fit=crop&q=80" alt="Safety" class="feature-image">
+            
+            <div class="article">
+                <p>Every nuclear accident — Chernobyl, Fukushima, Three Mile Island — followed the same pattern. Loss of coolant. Core overheating. Meltdown.</p>
+                
+                <p>Thorium molten salt reactors eliminate this entire failure mode. The fuel is <em>already molten</em>. If power is lost, the fuel drains into a cooling tank. No meltdown. No explosion. Physics, not engineering, provides the safety.</p>
+                
+                <ul class="the-list">
+                    <li>
+                        <strong>Fail-safe drain tanks</strong>
+                        Power loss = automatic fuel drainage. The reactor shuts down by gravity.
+                    </li>
+                    <li>
+                        <strong>No high-pressure steam</strong>
+                        Molten salt operates at atmospheric pressure. No containment vessel needed.
+                    </li>
+                    <li>
+                        <strong>Radiotoxicity drops in months</strong>
+                        After 500 years, thorium waste is less radioactive than the ore it came from.
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Environmental Analysis Section -->
+    <section class="section-full" style="background: var(--paper-dark);">
+        <div class="kicker">Climate Reality</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">The Carbon Math Doesn't Lie</h2>
+        
+        <div class="big-number">1,000x</div>
+        
+        <div class="article" style="max-width: 900px; margin: 0 auto;">
+            <p class="subhead" style="text-align: center;">Nuclear energy is 1,000 times more carbon-efficient than coal, and 100 times more land-efficient than solar.</p>
+            
+            <table class="data-table">
+                <tr>
+                    <th>Technology</th>
+                    <th>CO₂ / kWh</th>
+                    <th>Deaths / TWh</th>
+                    <th>Land / TWh</th>
+                    <th>Capacity Factor</th>
+                </tr>
+                <tr>
+                    <td>Coal</td>
+                    <td>820g</td>
+                    <td>24.6</td>
+                    <td>0.4 km²</td>
+                    <td>~50%</td>
+                </tr>
+                <tr>
+                    <td>Natural Gas</td>
+                    <td>490g</td>
+                    <td>2.8</td>
+                    <td>0.3 km²</td>
+                    <td>~55%</td>
+                </tr>
+                <tr>
+                    <td>Solar PV</td>
+                    <td>48g</td>
+                    <td>0.2</td>
+                    <td class="highlight">3.5 km²</td>
+                    <td>~25%</td>
+                </tr>
+                <tr>
+                    <td>Wind</td>
+                    <td>11g</td>
+                    <td>0.1</td>
+                    <td>7 km²</td>
+                    <td>~35%</td>
+                </tr>
+                <tr style="background: linear-gradient(90deg, var(--paper) 0%, rgba(196,30,58,0.1) 100%);">
+                    <td><strong>Nuclear</strong></td>
+                    <td class="highlight">12g</td>
+                    <td>0.1</td>
+                    <td>0.02 km²</td>
+                    <td class="highlight">~92%</td>
+                </tr>
+            </table>
+            
+            <p>Environmentalists who oppose nuclear power while demanding climate action are either ignorant or dishonest. Germany — the poster child for "Energiewende" — shut down nuclear plants and built lignite coal to replace them. Their emissions went up.</p>
+            
+            <div class="pull-quote">
+                If you oppose nuclear, you don't want to solve climate change. You want to feel good about caring.
+            </div>
+            
+            <p>The numbers don't care about our feelings. India needs 2,000 terawatt-hours annually by 2050. Meeting this with solar requires 7,000 square kilometers of panels — an area larger than Goa, covered in toxic cadmium telluride cells, built and replaced every 25 years.</p>
+            
+            <p>Nuclear requires 40 square kilometers. One PFBR-sized facility. That's the difference between energy security and environmental catastrophe.</p>
+        </div>
+    </section>
+    
+    <!-- Counter Arguments Section - Two Column -->
+    <section class="section-full">
+        <div class="kicker">Addressing the Skeptics</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">The Objections — And Why They're Wrong</h2>
+        
+        <div class="article">
+        
+        <div class="news-grid" style="margin-top: 40px;">
+            <div style="border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 30px;">
+                <h3 class="headline-sm" style="margin-bottom: 15px; color: var(--accent-red);">« But nuclear is too dangerous! »</h3>
+                <p>The statistics say otherwise. Nuclear energy has saved 1.8 million lives by preventing coal pollution. Even with Chernobyl and Fukushima, nuclear is the safest energy source per terawatt-hour.</p>
+                <p style="font-style: italic; color: var(--ink-light);">More people die falling off roofs installing solar panels than from nuclear accidents.</p>
+            </div>
+            
+            <div style="border-bottom: 1px solid var(--border); padding: 30px;">
+                <h3 class="headline-sm" style="margin-bottom: 15px; color: var(--accent-red);">« What about the waste? »</h3>
+                <p>All waste from all American nuclear reactors for 60 years would fill a football field 10 meters deep. Compare that to coal: 140 million tons of toxic ash per year in India alone, laced with mercury and arsenic.</p>
+                <p style="font-style: italic; color: var(--ink-light);">Nuclear waste is solid, contained, and decreasing in toxicity. Coal waste is airborne and kills now.</p>
+            </div>
+            
+            <div style="border-right: 1px solid var(--border); padding: 30px;">
+                <h3 class="headline-sm" style="margin-bottom: 15px; color: var(--accent-red);">« India can just use solar! »</h3>
+                <p>Solar cannot power a modern grid. It requires 4x overbuilding plus massive batteries. At scale, solar's land requirements, mining demands, and eventual waste are worse than nuclear.</p>
+                <p style="font-style: italic; color: var(--ink-light);">Germany spent €500B on solar and increased coal use. France spent less on nuclear and eliminated coal.</p>
+            </div>
+            
+            <div style="padding: 30px;">
+                <h3 class="headline-sm" style="margin-bottom: 15px; color: var(--accent-red);">« The West will sell us uranium »</h3>
+                <p>Energy independence is strategic independence. Japan discovered this in 1973 when OPEC quadrupled oil prices. Russia discovered it when sanctions cut off their nuclear fuel imports.</p>
+                <p style="font-style: italic; color: var(--ink-light);">India fought nuclear sanctions for 30 years. Why would we return to dependence?</p>
+            </div>
+        </div>
+        
+        <div class="highlight-box" style="margin-top: 40px;">
+            <h4>The Honest Truth</h4>
+            <p>Every objection to nuclear power exists because of fossil fuel lobbying. Saudi Aramco funds anti-nuclear environmental groups. Natural gas companies promote solar because it requires backup from their plants. Follow the money — it leads away from India's interests.</p>
+        </div>
+        
+        </div>
+    </section>
+    
+    <!-- Voices from the Field - Two Column -->
+    <div class="news-grid">
+        <div style="background: var(--paper-dark); padding: 30px;">
+            <div class="kicker">Firsthand Accounts</div>
+            <h2 class="headline-md">Words from Kalpakkam</h2>
+            
+            <div class="article" style="padding: 20px 0;">
+                <div class="highlight-box">
+                    <h4>From the Control Room</h4>
+                    <p>"I've operated reactors for 30 years. The safety systems are over-engineered by orders of magnitude. We have three independent shutdown systems, each capable of stopping the reactor alone. The real danger isn't the technology — it's political cowardice."</p>
+                    <p style="font-size: 12px; color: var(--ink-light); margin-top: 15px;">— Senior Reactor Operator, PFBR</p>
+                </div>
+                
+                <div class="highlight-box" style="border-left-color: var(--accent-gold);">
+                    <h4 style="color: var(--accent-gold);">From the Village Engineer</h4>
+                    <p>"My grandfather built the first reactor at Tarapur. My father worked at Kota. I trained at Kalpakkam. Each generation better educated, better paid. Nuclear power doesn't just generate electricity — it generates human capital."</p>
+                    <p style="font-size: 12px; color: var(--ink-light); margin-top: 15px;">— Mechanical Engineer, NPCIL</p>
+                </div>
+            </div>
+        </div>
+        
+        <div>
+            <div class="kicker">The Next Generation</div>
+            <h2 class="headline-md">What Young Scientists Say</h2>
+            
+            <div class="article" style="padding: 30px;">
+                <p style="font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; border-left: 4px solid var(--accent-red); padding-left: 20px; margin-bottom: 20px;">
+                    "I joined nuclear engineering because it matters. We're not making apps or advertisements. We're building the foundation of a civilization. Every reactor we commission will outlive us and serve our grandchildren. What other career offers that legacy?"
+                </p>
+                <p style="font-size: 12px; color: var(--ink-light); margin-bottom: 30px;">— PhD Candidate, IGCAR</p>
+                
+                <p style="font-family: 'IM Fell English', serif; font-style: italic; font-size: 20px; border-left: 4px solid var(--accent-gold); padding-left: 20px; margin-bottom: 20px;">
+                    "Thorium is our birthright. 500 years of energy independence sits in our beach sand. The only question is whether we have the will to claim it."
+                </p>
+                <p style="font-size: 12px; color: var(--ink-light);">— Research Fellow, BARC</p>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hidden History Section -->
+    <section class="section-full" style="background: linear-gradient(135deg, var(--paper-dark) 0%, var(--paper) 100%);">
+        <div class="kicker">Suppressed Knowledge</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">The Conspiracy Against Thorium</h2>
+        
+        <div class="article">
+            <p class="subhead" style="font-family: 'Playfair Display', serif; font-style: italic; font-size: 24px; text-align: center; max-width: 800px; margin: 0 auto 40px;">
+                A suppressed history: Why the world built uranium reactors when thorium was superior
+            </p>
+            
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1200&h=450&fit=crop&q=80" alt="Classified Documents" class="feature-image" style="height: 350px; filter: grayscale(60%) contrast(1.2);">
+            
+            <p>In 1962, Dr. Alvin Weinberg, director of Oak Ridge National Laboratory, had built a working thorium molten salt reactor. It ran for four years. It was safe, efficient, and meltdown-proof. And then it was cancelled.</p>
+            
+            <p>The reason wasn't technical. Weinberg had crossed the unspoken line: He spoke publicly about reactor safety and the dangers of nuclear weapons proliferation. The thorium fuel cycle doesn't produce weapons-grade plutonium easily. The uranium fuel cycle does.</p>
+            
+            <div class="highlight-box">
+                <h4>The Weinberg Excommunication</h4>
+                <p>Dr. Weinberg was fired from his own laboratory for "persistent advocacy of nuclear safety." The thorium reactor was shut down. The research was buried. The entire field went dormant for 40 years while nations built uranium reactors that could fuel weapons programs.</p>
+            </div>
+            
+            <p>India's three-stage program, announced by Bhabha in 1954, was the exception. We had no weapons-grade material to speak of, and massive thorium reserves. The rest of the world chose differently.</p>
+            
+            <p>The Cold War nuclear establishment chose uranium because it served military-industrial interests. The environmental movement chose to oppose nuclear indiscriminately, ignoring thorium's advantages. And India became the only nation pursuing the thorium path — alone, misunderstood, decades ahead.</p>
+            
+            <div class="pull-quote" style="font-size: 24px;">
+                They killed the thorium program not because it failed, but because it refused to feed the bomb.
+            </div>
+            
+            <p>Now, as the world wakes up to thorium's advantages, nations are scrambling to restart research. China has invested $3 billion. Norway is testing reactors. The United States has revived interest. But India — India has been working on this for 70 years.</p>
+            
+            <p style="font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 600; text-align: center; color: var(--accent-red); margin-top: 40px;">
+                We don't need to catch up. We need to finish what our fathers started.<br>
+                The world will come to us for thorium expertise.<br>
+                We must be ready.
+            </p>
+        </div>
+    </section>
+    
+    <!-- Economic Analysis Section -->
+    <section class="section-full">
+        <div class="kicker">The Business Case</div>
+        <h2 class="headline-lg" style="margin-bottom: 30px;">How Nuclear Pays For Itself</h2>
+        
+        <div class="article">
+            <p class="subhead">Nuclear reactors aren't just power plants. They're 60-year investments that transform economies.</p>
+            
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1200&h=400&fit=crop&q=80" alt="Financial Charts" class="feature-image" style="height: 350px;">
+            <p class="image-caption">The economics of nuclear versus alternatives — long-term thinking is profitable thinking</p>
+            
+            <p>A 1,000MW nuclear reactor costs ₹15,000 crores to build. Sounds expensive. Until you look at the lifetime numbers.</p>
+            
+            <table class="data-table">
+                <tr>
+                    <th>Metric</th>
+                    <th>Coal (Imported)</th>
+                    <th>Solar + Storage</th>
+                    <th>Thorium Nuclear</th>
+                </tr>
+                <tr>
+                    <td>Capital Cost</td>
+                    <td>₹7,000 Cr</td>
+                    <td>₹18,000 Cr</td>
+                    <td>₹15,000 Cr</td>
+                </tr>
+                <tr>
+                    <td>Fuel Cost / Year</td>
+                    <td>₹800 Cr</td>
+                    <td>₹50 Cr</td>
+                    <td>₹20 Cr</td>
+                </tr>
+                <tr>
+                    <td>Life Span</td>
+                    <td>30 years</td>
+                    <td>20 years (batteries: 10)</td>
+                    <td>60 years</td>
+                </tr>
+                <tr>
+                    <td>Total Cost / MWh</td>
+                    <td>₹4.50</td>
+                    <td>₹6.20</td>
+                    <td class="highlight">₹2.10</td>
+                </tr>
+                <tr>
+                    <td>Energy Security</td>
+                    <td>Import-dependent</td>
+                    <td>Weather-dependent</td>
+                    <td class="highlight">Fully domestic</td>
+                </tr>
+            </table>
+            
+            <p>But these numbers miss the bigger picture. Every reactor creates:</p>
+            <ul class="the-list">
+                <li>
+                    <strong>High-skill employment</strong>
+                    5,000 jobs during construction. 800 permanent skilled positions. Average salary: ₹18-45 LPA. Total lifetime payroll: ₹1,200 crores.
+                </li>
+                <li>
+                    <strong>Technology export revenue</strong>
+                    Russia earns $133B annually exporting nuclear technology. France, $70B. India has the thorium reserves to dominate this market.
+                </li>
+                <li>
+                    <strong>Industrial clustering</strong>
+                    Kalpakkam attracted 50+ ancillary industries. Every reactor becomes an innovation hub.
+                </li>
+                <li>
+                    <strong>Grid stability premium</strong>
+                    Stable baseload power prevents cascade failures. The 2012 India blackout cost the economy $6.7 billion—in one day.
+                </li>
+            </ul>
+            
+            <div class="pull-quote">
+                The cost of nuclear isn't measured in capital outlay. It's measured in the opportunity cost of not building it.
+            </div>
+        </div>
+    </section>
+    
+    <!-- Final Choice Section -->
+    <section class="section-full" style="background: var(--paper-dark);">
+        <div class="kicker">The Choice</div>
+        <h2 class="headline-lg" style="text-align: center;">KING OR COLONY</h2>
+        
+        <div class="article" style="max-width: 900px; margin: 30px auto;">
+            <p>Here is the fork in India's path. Down one road: We export thorium ore to America and China. They build the reactors. They sell us power on their terms. We become a resource colony with extra steps.</p>
+            
+            <p>Down the other: We build the reactors. We master the fuel cycle. We export reactors to Africa, to Southeast Asia, to Latin America. We become the energy backbone of the Global South.</p>
+            
+            <div class="pull-quote" style="font-size: 32px; font-weight: 900;">
+                There is no third option. Neutrality is surrender. Delay is defeat.
+            </div>
+        </div>
+        
+        <div class="cta-box">
+            <p>Build the reactors. Master the cycle. Export to the world. Or watch others do it with your resources.</p>
+            <strong>CHOOSE.</strong>
+        </div>
+    </section>
+    
+    <!-- Final Tribute -->
+    <section class="final-section">
+        <div class="kicker">In Memory Of</div>
+        
+        <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&h=500&fit=crop&q=80" alt="Candles Memorial" class="final-image">
+        
+        <div class="tribute-text">
+            The Victims of Chernobyl<br>
+            <span style="color: var(--accent-gold);">Homi Jehangir Bhabha</span><br>
+            January 30, 1909 — January 24, 1966
+        </div>
+        
+        <div class="tribute-quote">
+            "I know India will succeed in nuclear energy. I only wish I could live to see it."
+            <br>— Dr. Homi J. Bhabha, last recorded statement
+        </div>
+        
+        <div class="ending-line">
+            We Will Finish What They Started · We Will Honor What They Sacrificed
+        </div>
+    </section>
+    
+</div>
+
+</body>
+</html>
